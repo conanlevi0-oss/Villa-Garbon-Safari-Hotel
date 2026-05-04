@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${playfair.variable} font-sans antialiased bg-[#0a0a0a] text-white flex flex-col min-h-screen pb-16 md:pb-0`}
+        className={`${inter.variable} ${playfair.variable} font-sans antialiased bg-[#111a08] text-white flex flex-col min-h-screen pb-16 md:pb-0`}
       >
         <Navbar />
         <main className="flex-grow pt-20">

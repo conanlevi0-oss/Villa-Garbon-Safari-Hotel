@@ -10,14 +10,14 @@ export default function Home() {
       <section className="relative h-[90vh] w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=2000"
-            alt="VILLA GARBON SAFARIS HOTEL Luxury Apartment"
+            src="/assets/VG9.jpeg"
+            alt="VILLA GARBON SAFARIS HOTEL Exterior View"
             fill
-            className="object-cover opacity-60 brightness-[0.8] contrast-[1.1]"
+            className="object-cover opacity-70 brightness-[0.85] contrast-[1.05]"
             priority
             quality={100}
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-[#0a0a0a]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0d1208]/70 via-[#0d1208]/40 to-[#111a08]" />
         </div>
         
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
@@ -76,7 +76,7 @@ export default function Home() {
       </section>
 
       {/* Introduction Section */}
-      <section className="py-24 bg-[#0a0a0a]">
+      <section className="py-24 bg-[#111a08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <RevealOnScroll direction="right">
@@ -116,7 +116,7 @@ export default function Home() {
       </section>
       
       {/* Featured Rooms Promo */}
-      <section className="py-24 bg-[#111]">
+      <section className="py-24 bg-[#182210]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <RevealOnScroll>
             <h2 className="text-gold tracking-[0.3em] uppercase text-sm font-semibold mb-4">Premium Stays</h2>
@@ -125,21 +125,21 @@ export default function Home() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <RevealOnScroll delay={0.2} className="relative h-[400px] group overflow-hidden">
-              <Image src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=2000" alt="Bedroom View" fill className="object-cover group-hover:scale-105 transition-transform duration-700 brightness-[0.9]" quality={100} />
+              <Image src="/assets/VG11.jpeg" alt="Poolside Relaxation at Villa Garbon" fill className="object-cover group-hover:scale-105 transition-transform duration-700 brightness-[0.9]" quality={100} />
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
               <div className="absolute bottom-8 left-8 text-left">
-                <h4 className="text-2xl font-serif text-white mb-2">Executive Bedroom</h4>
-                <p className="text-gray-300 mb-4">Plush bedding and elegant decor.</p>
+                <h4 className="text-2xl font-serif text-white mb-2">Poolside Retreat</h4>
+                <p className="text-gray-300 mb-4">Unwind by the crystal-clear pool.</p>
                 <Link href="/rooms" className="text-gold uppercase tracking-wider text-sm font-semibold hover:text-white">View Details →</Link>
               </div>
             </RevealOnScroll>
             
             <RevealOnScroll delay={0.4} className="relative h-[400px] group overflow-hidden">
-              <Image src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=2000" alt="Living Area View" fill className="object-cover group-hover:scale-105 transition-transform duration-700 brightness-[0.9]" quality={100} />
+              <Image src="/assets/VG3.jpeg" alt="Cozy Living Space at Villa Garbon" fill className="object-cover group-hover:scale-105 transition-transform duration-700 brightness-[0.9]" quality={100} />
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
               <div className="absolute bottom-8 left-8 text-left">
-                <h4 className="text-2xl font-serif text-white mb-2">Spacious Living</h4>
-                <p className="text-gray-300 mb-4">Fully equipped and ready for you.</p>
+                <h4 className="text-2xl font-serif text-white mb-2">Homely Comfort</h4>
+                <p className="text-gray-300 mb-4">Elegantly designed for your relaxation.</p>
                 <Link href="/rooms" className="text-gold uppercase tracking-wider text-sm font-semibold hover:text-white">View Details →</Link>
               </div>
             </RevealOnScroll>
@@ -147,8 +147,27 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Scenic Grounds Section — VG8 */}
+      <section className="relative h-[60vh] w-full overflow-hidden">
+        <Image
+          src="/assets/VG8.jpeg"
+          alt="Lush tropical grounds surrounding Villa Garbon Safaris Hotel"
+          fill
+          className="object-cover brightness-[0.75]"
+          quality={100}
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#111a08]/80 via-transparent to-transparent" />
+        <div className="absolute bottom-10 left-0 right-0 text-center px-4">
+          <RevealOnScroll direction="up">
+            <p className="text-gold uppercase tracking-[0.3em] text-xs font-semibold mb-3">Our Grounds</p>
+            <h2 className="text-4xl md:text-5xl font-serif text-white font-bold">Surrounded by <span className="italic font-light">Nature</span></h2>
+            <p className="text-gray-300 mt-4 max-w-lg mx-auto text-lg font-light">Verdant landscapes and fresh air — a true retreat from the city.</p>
+          </RevealOnScroll>
+        </div>
+      </section>
+
       {/* Reviews Section */}
-      <section className="py-24 bg-[#0a0a0a]">
+      <section className="py-24 bg-[#111a08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <RevealOnScroll>
             <h2 className="text-gold tracking-[0.3em] uppercase text-sm font-semibold mb-4">What Our Guests Say</h2>
@@ -163,7 +182,7 @@ export default function Home() {
           </RevealOnScroll>
           
           <div className="grid grid-cols-1 md:grid-cols-1 gap-8 max-w-2xl mx-auto">
-            <RevealOnScroll className="bg-[#111] p-8 rounded-sm border border-white/5 text-left italic font-light text-gray-300">
+            <RevealOnScroll className="bg-[#182210] p-8 rounded-sm border border-white/5 text-left italic font-light text-gray-300">
               "An exceptional stay at Villa Garbon Safaris Hotel. The attention to detail and the quality of the furnishings made it feel like a true home away from home. The service in Ishaka is unmatched!"
               <div className="mt-6 font-serif not-italic font-bold text-gold flex items-center justify-between">
                 <span>— Satisfied Guest</span>

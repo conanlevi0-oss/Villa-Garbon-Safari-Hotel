@@ -9,9 +9,9 @@ export const metadata = {
 
 export default function RoomsPage() {
   return (
-    <div className="bg-[#0a0a0a] min-h-screen pb-24">
+    <div className="bg-[#111a08] min-h-screen pb-24">
       {/* Page Header */}
-      <section className="pt-24 pb-16 bg-[#111] border-b border-white/5">
+      <section className="pt-24 pb-16 bg-[#182210] border-b border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <RevealOnScroll>
             <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6">Our <span className="text-gold italic">Accommodations</span></h1>
@@ -27,10 +27,10 @@ export default function RoomsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <RevealOnScroll direction="right" className="space-y-6">
             <div className="relative h-[400px] w-full">
-              <Image src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=2000" alt="Premium Bedroom" fill className="object-cover rounded-sm brightness-[0.9] contrast-[1.1]" quality={100} />
+              <Image src="/assets/VG233.png" alt="Luxury Bathroom in Premium Suite at Villa Garbon" fill className="object-cover rounded-sm brightness-[0.9] contrast-[1.1]" quality={100} />
             </div>
             <div className="relative h-[300px] w-full hidden lg:block">
-              <Image src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=2000" alt="Living Area" fill className="object-cover rounded-sm brightness-[0.9] contrast-[1.1]" quality={100} />
+              <Image src="/assets/VG22.png" alt="One-Bedroom Premium Suite Interior" fill className="object-cover rounded-sm brightness-[0.9] contrast-[1.1]" quality={100} />
             </div>
           </RevealOnScroll>
           
@@ -75,6 +75,31 @@ export default function RoomsPage() {
               </Link>
             </div>
           </RevealOnScroll>
+        </div>
+      </section>
+      {/* Additional Features Section */}
+      <section className="py-24 bg-[#182210]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <RevealOnScroll direction="right">
+              <h2 className="text-3xl font-serif font-bold mb-8 text-white">Homely Comfort</h2>
+              <p className="text-gray-300 font-light leading-relaxed text-lg mb-6">
+                Our suites are more than just rooms; they are designed to be your home away from home. Every corner is thoughtfully curated to provide a sense of belonging and tranquility.
+              </p>
+              <p className="text-gray-300 font-light leading-relaxed text-lg mb-10">
+                With plush furnishings, warm lighting, and modern decor, you can truly unwind and enjoy the peaceful atmosphere of Ishaka.
+              </p>
+            </RevealOnScroll>
+            <RevealOnScroll direction="left" className="relative h-[450px] w-full">
+              <Image
+                src="/assets/VG3.jpeg"
+                alt="Cozy Living Area at Villa Garbon"
+                fill
+                className="object-cover rounded-sm brightness-[0.9] contrast-[1.1]"
+                quality={100}
+              />
+            </RevealOnScroll>
+          </div>
         </div>
       </section>
     </div>

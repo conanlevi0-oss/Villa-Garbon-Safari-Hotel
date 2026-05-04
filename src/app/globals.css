@@ -1,22 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold-400: #e5c158;
-  --color-gold-500: #d4af37;
-  --color-gold-600: #b5952f;
-  --color-gold-700: #937826;
-  
+  /* Military Yellow replaces Gold */
+  --color-gold-400: #f0d44a;
+  --color-gold-500: #d4b800;
+  --color-gold-600: #b09800;
+  --color-gold-700: #8c7800;
+
   --font-sans: "Inter", sans-serif;
   --font-serif: "Playfair Display", serif;
 }
 
 @layer base {
   body {
-    @apply bg-[#0a0a0a] text-white antialiased;
+    /* Deep army / forest green base */
+    @apply bg-[#111a08] text-white antialiased;
   }
 }
 
-/* Custom utility for text-gold */
+/* Custom utility for text-gold (now military yellow) */
 .text-gold {
   color: var(--color-gold-500);
 }

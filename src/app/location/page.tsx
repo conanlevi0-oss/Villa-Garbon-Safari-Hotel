@@ -8,9 +8,9 @@ export const metadata = {
 
 export default function LocationPage() {
   return (
-    <div className="bg-[#0a0a0a] min-h-screen pb-24">
+    <div className="bg-[#111a08] min-h-screen pb-24">
       {/* Page Header */}
-      <section className="pt-24 pb-16 bg-[#111] border-b border-white/5">
+      <section className="pt-24 pb-16 bg-[#182210] border-b border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <RevealOnScroll>
             <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6">Location & <span className="text-gold italic">Contact</span></h1>
@@ -82,7 +82,7 @@ export default function LocationPage() {
           
           {/* Map Placeholder */}
           <RevealOnScroll direction="left" className="h-full min-h-[400px]">
-            <div className="w-full h-full bg-[#111] border border-white/10 flex flex-col items-center justify-center p-8 text-center rounded-sm">
+            <div className="w-full h-full bg-[#182210] border border-white/10 flex flex-col items-center justify-center p-8 text-center rounded-sm">
               <MapPin size={48} className="text-gold mb-6 opacity-50" />
               <h3 className="text-2xl font-serif text-white mb-4">Interactive Map</h3>
               <p className="text-gray-400 max-w-md">

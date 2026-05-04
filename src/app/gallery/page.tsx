@@ -7,19 +7,21 @@ export const metadata = {
 };
 
 const images = [
-  "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=2000",
-  "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=2000",
-  "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=2000",
-  "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=2000",
-  "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=2000",
-  "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=2000"
+  "/assets/VG9.jpeg",
+  "/assets/VG11.jpeg",
+  "/assets/VG22.png",
+  "/assets/VG233.png",
+  "/assets/VG6.jpeg",
+  "/assets/VG8.jpeg",
+  "/assets/VG5.jpeg",
+  "/assets/VG3.jpeg",
 ];
 
 export default function GalleryPage() {
   return (
-    <div className="bg-[#0a0a0a] min-h-screen pb-24">
+    <div className="bg-[#111a08] min-h-screen pb-24">
       {/* Page Header */}
-      <section className="pt-24 pb-16 bg-[#111] border-b border-white/5">
+      <section className="pt-24 pb-16 bg-[#182210] border-b border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <RevealOnScroll>
             <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6">Our <span className="text-gold italic">Gallery</span></h1>
